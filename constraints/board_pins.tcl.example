@@ -1,0 +1,8 @@
+# Copy and fill from the actual schematic. Example syntax only:
+# set_location_assignment PIN_<clock> -to clk
+# set_location_assignment PIN_<reset> -to reset_n
+# set_location_assignment PIN_<scl> -to scl
+# set_location_assignment PIN_<sda> -to sda
+# set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to scl
+# set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to sda
+# Assign remaining ports and select standards matching actual bank voltages.

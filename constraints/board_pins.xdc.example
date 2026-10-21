@@ -1,0 +1,9 @@
+# Copy, fill with your board's schematic values, then pass as TMP117_PINS.
+# No active pin assignments: placeholders must never become real programming data.
+# set_property PACKAGE_PIN <clock_pin> [get_ports clk]
+# set_property PACKAGE_PIN <reset_pin> [get_ports reset_n]
+# set_property PACKAGE_PIN <scl_pin> [get_ports scl]
+# set_property PACKAGE_PIN <sda_pin> [get_ports sda]
+# set_property IOSTANDARD LVCMOS33 [get_ports {clk reset_n scl sda}]
+# Assign all temperature_raw[15:0], status and error ports too, or wrap the core
+# in a board-specific top that consumes them internally (ILA/UART/display/etc.).

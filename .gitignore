@@ -1,0 +1,33 @@
+build/
+work/
+transcript
+vsim.wlf
+*.qpf
+*.qsf
+db/
+incremental_db/
+
+# Generated simulation and implementation files
+modelsim.ini
+*.wlf
+*.vvp
+*.vcd
+*.jou
+*.pb
+*.str
+*.rpt
+.Xil/
+.qsys_edit/
+output_files/
+build_*.log
+vivado*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

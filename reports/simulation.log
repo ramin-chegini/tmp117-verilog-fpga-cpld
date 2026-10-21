@@ -1,0 +1,16 @@
+/workspace/scratch/0433d17ec920/tools/local/usr/bin/iverilog -B /workspace/scratch/0433d17ec920/tools/local/usr/lib/x86_64-linux-gnu/ivl -g2005-sv -Wall -s tb_i2c_reg16_master -o build/master.vvp rtl/i2c_reg16_master.v rtl/tmp117_controller.v rtl/tmp117_top.v sim/tmp117_model.v sim/tb_i2c_reg16_master.v
+/workspace/scratch/0433d17ec920/tools/local/usr/bin/vvp -M /workspace/scratch/0433d17ec920/tools/local/usr/lib/x86_64-linux-gnu/ivl build/master.vvp
+VCD info: dumpfile build/i2c.vcd opened for output.
+PASS positive/negative/zero/fractional temperature and byte order
+PASS NACK at every transmitted byte and wrong/missing address
+PASS finite clock stretching
+PASS stuck SCL/SDA timeout and recovery after line release
+PASS reset during active transfer
+ALL MASTER TESTS PASSED
+sim/tb_i2c_reg16_master.v:69: $finish called at 7083000000 (1ps)
+/workspace/scratch/0433d17ec920/tools/local/usr/bin/iverilog -B /workspace/scratch/0433d17ec920/tools/local/usr/lib/x86_64-linux-gnu/ivl -g2005-sv -Wall -s tb_tmp117_top -o build/top.vvp rtl/i2c_reg16_master.v rtl/tmp117_controller.v rtl/tmp117_top.v sim/tmp117_model.v sim/tb_tmp117_top.v
+/workspace/scratch/0433d17ec920/tools/local/usr/bin/vvp -M /workspace/scratch/0433d17ec920/tools/local/usr/lib/x86_64-linux-gnu/ivl build/top.vvp
+VCD info: dumpfile build/tmp117.vcd opened for output.
+PASS startup/config retry, periodic signed samples, valid pulse, read-error recovery
+ALL TOP TESTS PASSED
+sim/tb_tmp117_top.v:46: $finish called at 2737951000 (1ps)

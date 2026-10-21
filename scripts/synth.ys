@@ -1,0 +1,8 @@
+# Synthesize the pad-free core for a portable structural sanity check.
+# Top-level pads are mapped by Vivado/Quartus, not by this generic synthesis.
+read_verilog rtl/i2c_reg16_master.v rtl/tmp117_controller.v
+hierarchy -check -top tmp117_controller
+synth -top tmp117_controller
+check -assert
+stat
+write_json build/tmp117_core.json
